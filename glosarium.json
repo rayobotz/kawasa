@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "kata": {
     "でんしゃに": "kereta (naik…)",
     "のります": "naik (kendaraan)",
@@ -73,6 +73,13 @@
     "みちに": "di jalan; di pinggir jalan",
     "さいています": "sedang mekar; bermekaran",
     "じてんしゃで": "dengan sepeda; naik sepeda",
-    "がっこうに": "ke sekolah"
+    "がっこうに": "ke sekolah",
+    "としょかんに": "ke perpustakaan",
+    "としょかんは": "perpustakaan (topik)",
+    "しずかです": "tenang; sunyi",
+    "さがします": "mencari",
+    "えほんを": "buku bergambar (objek)",
+    "みつけます": "menemukan",
+    "ゆっくり": "dengan santai; perlahan"
   }
 }
