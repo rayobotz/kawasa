@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "kata": {
     "でんしゃに": "kereta (naik…)",
     "のります": "naik (kendaraan)",
@@ -80,6 +80,11 @@
     "さがします": "mencari",
     "えほんを": "buku bergambar (objek)",
     "みつけます": "menemukan",
-    "ゆっくり": "dengan santai; perlahan"
+    "ゆっくり": "dengan santai; perlahan",
+    "カレーを": "kari (objek)",
+    "やさいと": "sayuran dan…",
+    "にくを": "daging (objek)",
+    "なべで": "dengan panci; di panci",
+    "にます": "merebus (pelan-pelan); memasak dengan direbus"
   }
 }
