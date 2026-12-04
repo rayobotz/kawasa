@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "kata": {
     "でんしゃに": "kereta (naik…)",
     "のります": "naik (kendaraan)",
@@ -95,6 +95,16 @@
     "えも": "gambar juga",
     "ポストに": "ke kotak pos",
     "ともだちが": "teman (subjek)",
-    "よろこぶと": "kalau senang; ketika senang"
+    "よろこぶと": "kalau senang; ketika senang",
+    "クリスマスが": "Natal (subjek)",
+    "ちかいです": "sudah dekat",
+    "まちの": "kota punya / dari kota",
+    "ツリーは": "pohon Natal (topik)",
+    "プレゼントを": "hadiah (objek)",
+    "あかい": "merah",
+    "リボンを": "pita (objek)",
+    "つけます": "memasang; mengikat",
+    "ともだちは": "teman (topik)",
+    "よろこびます": "senang; gembira"
   }
 }
