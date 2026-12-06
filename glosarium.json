@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "kata": {
     "でんしゃに": "kereta (naik…)",
     "のります": "naik (kendaraan)",
@@ -105,6 +105,16 @@
     "リボンを": "pita (objek)",
     "つけます": "memasang; mengikat",
     "ともだちは": "teman (topik)",
-    "よろこびます": "senang; gembira"
+    "よろこびます": "senang; gembira",
+    "ふゆです": "sekarang musim dingin",
+    "こたつが": "kotatsu (subjek)",
+    "あります": "ada",
+    "ねこは": "kucing (topik)",
+    "こたつの": "kotatsu punya / dari kotatsu",
+    "なかで": "di dalam (…nya)",
+    "ねます": "tidur",
+    "からだが": "badan (subjek)",
+    "まるくなります": "menjadi bulat; meringkuk",
+    "あたたかくて": "hangat, dan…"
   }
 }
